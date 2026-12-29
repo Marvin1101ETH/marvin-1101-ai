@@ -18,5 +18,5 @@ Marvin 和 Pepe 損友互坑。
 - X：https://x.com/MarvinWillWin/status/2137627079378386971
 
 ## 暴富 meme 考古 Day2 WIF
-- Threads：https://www.threads.com/@marvin_eth_1101/post/DhhmB1ODlA_
+- Threads：<https://www.threads.com/@marvin_eth_1101/post/DhhmB1ODlA_>
 - X：https://x.com/MarvinWillWin/status/2137820807535689929
