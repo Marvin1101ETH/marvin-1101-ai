@@ -31,3 +31,7 @@ Marvin 和全明星朋友一起跨年。
 ## 暴富 meme 考古 Day4 MOODENG
 - Threads：https://www.threads.com/@marvin_eth_1101/post/DhnwrTTjDYC
 - X 二號：https://x.com/MarvinWillWin/status/2138689087150416238
+
+## Marvin 沙發跨年視頻
+署名：Kelly (@MartianPupMarv)
+- X：https://x.com/MartianPupMarv/status/2138478920487862556
