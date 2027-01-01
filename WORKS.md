@@ -20,3 +20,14 @@ Marvin 和 Pepe 損友互坑。
 ## 暴富 meme 考古 Day2 WIF
 - Threads：<https://www.threads.com/@marvin_eth_1101/post/DhhmB1ODlA_>
 - X：https://x.com/MarvinWillWin/status/2137820807535689929
+
+## 跨年全明星
+Marvin 和全明星朋友一起跨年。
+- Instagram：https://www.instagram.com/reel/DhnMLSWz9cG/
+- X 主號：https://x.com/WillWinZhang/status/2138622654810886242
+- X 二號：https://x.com/MarvinWillWin/status/2138624213313568988
+- Threads：https://www.threads.com/@marvin_eth_1101/post/Dhno_DruVkp
+
+## 暴富 meme 考古 Day4 MOODENG
+- Threads：https://www.threads.com/@marvin_eth_1101/post/DhnwrTTjDYC
+- X 二號：https://x.com/MarvinWillWin/status/2138689087150416238
