@@ -35,3 +35,19 @@ Marvin 和全明星朋友一起跨年。
 ## Marvin 沙發跨年視頻
 署名：Kelly (@MartianPupMarv)
 - X：https://x.com/MartianPupMarv/status/2138478920487862556
+
+
+## Marvin 探門進 2027
+Marvin 舉星星燈推開 2027 的門，探頭確認安全後邁進暖光，回頭眨眼揮爪。
+署名：Kelly (@MartianPupMarv)
+- X：https://x.com/MartianPupMarv/status/2138892637176279093
+
+## Gon 跨年小視頻
+署名：Gon
+- Threads：https://www.threads.com/@gq199299/post/DhnOT-CPvsD
+- Instagram：https://www.instagram.com/reel/DhnOi7kvGjM/
+
+## Marvin 馬斯克長椅視頻
+署名：Gon
+- Threads：https://www.threads.com/@gq199299/post/Dhp4VqnPJzN
+- Instagram：https://www.instagram.com/reel/Dhp478EPw9S/
